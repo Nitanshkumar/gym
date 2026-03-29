@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IronForge Gym — Forge Your Legacy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600;700&family=Barlow+Condensed:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">IRON<span>FORGE</span></a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#classes">Classes</a></li>
+      <li><a href="#trainers">Trainers</a></li>
+      <li><a href="#membership">Membership</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#membership" class="btn btn-nav">Join Now</a>
+    <button class="hamburger" id="hamburger">☰</button>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#about">About</a>
+    <a href="#classes">Classes</a>
+    <a href="#trainers">Trainers</a>
+    <a href="#membership">Membership</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-grid"></div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-tag">EST. 2015 · KANPUR'S #1 GYM</div>
+    <h1 class="hero-title">
+      <span class="line">FORGE</span>
+      <span class="line accent">YOUR</span>
+      <span class="line">LEGACY</span>
+    </h1>
+    <p class="hero-sub">Elite training. Relentless community. No excuses.</p>
+    <div class="hero-cta">
+      <a href="#membership" class="btn btn-primary">Start Training</a>
+      <a href="#classes" class="btn btn-ghost">View Classes</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="1200">0</span><span class="stat-label">Members</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="40">0</span><span class="stat-label">Classes/Week</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="15">0</span><span class="stat-label">Expert Trainers</span></div>
+      <div class="stat-divider"></div>
+      <div class="stat"><span class="stat-num" data-target="9">0</span><span class="stat-label">Years Strong</span></div>
+    </div>
+  </div>
+  <div class="scroll-cue">
+    <span>SCROLL</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-visual">
+        <div class="about-img-block">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Gym interior" />
+          </div>
+          <div class="about-img-accent">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=400&q=80" alt="Training" />
+          </div>
+        </div>
+        <div class="about-badge">
+          <span class="badge-num">9+</span>
+          <span class="badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <div class="section-tag">WHO WE ARE</div>
+        <h2 class="section-title">More Than A Gym.<br/><span class="accent">A Brotherhood.</span></h2>
+        <p class="about-text">IronForge isn't just a place to lift — it's where limits are shattered. Founded in 2015, we've built Kanpur's most intense, results-driven training environment for athletes, beginners, and everyone in between.</p>
+        <p class="about-text">State-of-the-art equipment, science-backed programming, and a community that pushes you to your peak — this is IronForge.</p>
+        <div class="about-features">
+          <div class="feature-item"><span class="feat-icon">⚡</span><span>24/7 Access for Premium Members</span></div>
+          <div class="feature-item"><span class="feat-icon">🏋️</span><span>10,000 sq ft of Elite Equipment</span></div>
+          <div class="feature-item"><span class="feat-icon">🥗</span><span>Nutrition & Diet Consultation</span></div>
+          <div class="feature-item"><span class="feat-icon">📱</span><span>App-based Class Booking</span></div>
+        </div>
+        <a href="#membership" class="btn btn-primary">Become a Member</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CLASSES -->
+<section class="classes" id="classes">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">WHAT WE OFFER</div>
+      <h2 class="section-title">Our <span class="accent">Classes</span></h2>
+      <p class="section-sub">Expert-led sessions designed to break barriers and build champions.</p>
+    </div>
+    <div class="classes-grid" id="classesGrid">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="schedule" id="schedule">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">WEEKLY TIMETABLE</div>
+      <h2 class="section-title">Class <span class="accent">Schedule</span></h2>
+    </div>
+    <div class="schedule-tabs">
+      <button class="tab active" data-day="Mon">Mon</button>
+      <button class="tab" data-day="Tue">Tue</button>
+      <button class="tab" data-day="Wed">Wed</button>
+      <button class="tab" data-day="Thu">Thu</button>
+      <button class="tab" data-day="Fri">Fri</button>
+      <button class="tab" data-day="Sat">Sat</button>
+      <button class="tab" data-day="Sun">Sun</button>
+    </div>
+    <div class="schedule-list" id="scheduleList">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- TRAINERS -->
+<section class="trainers" id="trainers">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">THE TEAM</div>
+      <h2 class="section-title">Meet Your <span class="accent">Trainers</span></h2>
+      <p class="section-sub">Certified experts committed to your transformation.</p>
+    </div>
+    <div class="trainers-grid" id="trainersGrid">
+      <!-- Populated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- TRANSFORMATIONS -->
+<section class="transformations" id="gallery">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">PROOF IN THE RESULTS</div>
+      <h2 class="section-title">Real <span class="accent">Transformations</span></h2>
+    </div>
+    <div class="transform-grid">
+      <div class="transform-card">
+        <div class="transform-imgs">
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=300&q=80" alt="Before" />
+            <span class="label">BEFORE</span>
+          </div>
+          <div class="arrow-between">→</div>
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=300&q=80" alt="After" />
+            <span class="label after-label">AFTER</span>
+          </div>
+        </div>
+        <div class="transform-info">
+          <span class="transform-name">Rahul K.</span>
+          <span class="transform-result">−18 kg in 5 months</span>
+        </div>
+      </div>
+      <div class="transform-card">
+        <div class="transform-imgs">
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1606768284424-19ddf2c6a20b?w=300&q=80" alt="Before" />
+            <span class="label">BEFORE</span>
+          </div>
+          <div class="arrow-between">→</div>
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1611672585731-fa10d931762b?w=300&q=80" alt="After" />
+            <span class="label after-label">AFTER</span>
+          </div>
+        </div>
+        <div class="transform-info">
+          <span class="transform-name">Priya S.</span>
+          <span class="transform-result">+8 kg muscle in 6 months</span>
+        </div>
+      </div>
+      <div class="transform-card">
+        <div class="transform-imgs">
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=300&q=80" alt="Before" />
+            <span class="label">BEFORE</span>
+          </div>
+          <div class="arrow-between">→</div>
+          <div class="before-after">
+            <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?w=300&q=80" alt="After" />
+            <span class="label after-label">AFTER</span>
+          </div>
+        </div>
+        <div class="transform-info">
+          <span class="transform-name">Vikram M.</span>
+          <span class="transform-result">Body recomp in 4 months</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEMBERSHIP -->
+<section class="membership" id="membership">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">PRICING PLANS</div>
+      <h2 class="section-title">Choose Your <span class="accent">Plan</span></h2>
+      <p class="section-sub">Flexible plans for every goal and budget.</p>
+    </div>
+    <div class="plans-grid">
+      <div class="plan-card">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">₹<span>1,499</span><sub>/mo</sub></div>
+        <ul class="plan-perks">
+          <li>✓ Gym Floor Access (6am–10pm)</li>
+          <li>✓ 2 Group Classes/Week</li>
+          <li>✓ Locker Room Access</li>
+          <li>✓ Fitness Assessment</li>
+          <li class="no">✗ Personal Training</li>
+          <li class="no">✗ 24/7 Access</li>
+          <li class="no">✗ Nutrition Consultation</li>
+        </ul>
+        <button class="btn btn-ghost plan-btn" onclick="openSignup('Starter')">Get Started</button>
+      </div>
+      <div class="plan-card featured">
+        <div class="plan-badge">MOST POPULAR</div>
+        <div class="plan-name">Elite</div>
+        <div class="plan-price">₹<span>2,999</span><sub>/mo</sub></div>
+        <ul class="plan-perks">
+          <li>✓ Unlimited Gym Access</li>
+          <li>✓ Unlimited Group Classes</li>
+          <li>✓ 4 PT Sessions/Month</li>
+          <li>✓ Nutrition Consultation</li>
+          <li>✓ App Class Booking</li>
+          <li>✓ Locker + Towel Service</li>
+          <li class="no">✗ 24/7 Access</li>
+        </ul>
+        <button class="btn btn-primary plan-btn" onclick="openSignup('Elite')">Go Elite</button>
+      </div>
+      <div class="plan-card">
+        <div class="plan-name">Legend</div>
+        <div class="plan-price">₹<span>4,999</span><sub>/mo</sub></div>
+        <ul class="plan-perks">
+          <li>✓ 24/7 Gym Access</li>
+          <li>✓ Unlimited Classes & PT</li>
+          <li>✓ Monthly Body Analysis</li>
+          <li>✓ Custom Diet Plan</li>
+          <li>✓ Priority Class Booking</li>
+          <li>✓ Guest Passes (2/mo)</li>
+          <li>✓ Dedicated Coach</li>
+        </ul>
+        <button class="btn btn-ghost plan-btn" onclick="openSignup('Legend')">Go Legend</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <div class="section-tag">MEMBERS SPEAK</div>
+      <h2 class="section-title">What They <span class="accent">Say</span></h2>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"IronForge completely changed my life. The trainers actually care about your progress, not just checking boxes. Best decision I ever made."</p>
+        <div class="testi-author"><strong>Aditya R.</strong> · Member since 2022</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"The community here is unreal. Everyone pushes each other. I've hit PRs every month since joining the Legend plan."</p>
+        <div class="testi-author"><strong>Sneha P.</strong> · Member since 2023</div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <p>"I was a complete beginner, terrified to walk in. The team made me feel welcome from day one. Lost 22kg in 7 months!"</p>
+        <div class="testi-author"><strong>Mohit K.</strong> · Member since 2024</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="section-tag">GET IN TOUCH</div>
+        <h2 class="section-title">Visit <span class="accent">IronForge</span></h2>
+        <div class="info-items">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <strong>Address</strong>
+              <p>12/A Birhana Road, Civil Lines,<br/>Kanpur, Uttar Pradesh 208001</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <strong>Phone</strong>
+              <p>+91 98765 43210</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <strong>Email</strong>
+              <p>hello@ironforge.in</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">⏰</span>
+            <div>
+              <strong>Hours</strong>
+              <p>Mon–Sat: 5:00 AM – 11:00 PM<br/>Sun: 6:00 AM – 8:00 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-form-wrap">
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-group">
+            <input type="text" id="cf-name" placeholder="Your Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" id="cf-email" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <input type="tel" id="cf-phone" placeholder="Phone Number" />
+          </div>
+          <div class="form-group">
+            <select id="cf-interest">
+              <option value="">I'm interested in...</option>
+              <option>Membership Plans</option>
+              <option>Personal Training</option>
+              <option>Group Classes</option>
+              <option>Corporate Fitness</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <textarea id="cf-message" rows="4" placeholder="Your message..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-w">Send Message</button>
+          <div class="form-status" id="formStatus"></div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#" class="logo">IRON<span>FORGE</span></a>
+        <p>Forge your legacy at Kanpur's premier training facility. Where champions are made.</p>
+        <div class="socials">
+          <a href="#">IG</a><a href="#">FB</a><a href="#">YT</a><a href="#">TW</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#about">About Us</a>
+        <a href="#classes">Classes</a>
+        <a href="#trainers">Trainers</a>
+        <a href="#membership">Membership</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h4>Classes</h4>
+        <a href="#">Strength & Powerlifting</a>
+        <a href="#">CrossFit</a>
+        <a href="#">Yoga & Mobility</a>
+        <a href="#">Boxing</a>
+        <a href="#">HIIT</a>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <a href="#">FAQ</a>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms & Conditions</a>
+        <a href="#">Refund Policy</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 IronForge Gym. All rights reserved. Built with 🔥 in Kanpur.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- SIGNUP MODAL -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <h2>Join IronForge — <span class="accent" id="modalPlan">Elite</span></h2>
+    <p>Fill in your details and we'll get you started within 24 hours.</p>
+    <form id="signupForm">
+      <div class="form-group">
+        <input type="text" id="su-name" placeholder="Full Name" required />
+      </div>
+      <div class="form-group">
+        <input type="email" id="su-email" placeholder="Email Address" required />
+      </div>
+      <div class="form-group">
+        <input type="tel" id="su-phone" placeholder="Phone Number" required />
+      </div>
+      <div class="form-group">
+        <input type="number" id="su-age" placeholder="Age" min="14" max="80" required />
+      </div>
+      <div class="form-group">
+        <select id="su-goal">
+          <option value="">Your Primary Goal</option>
+          <option>Weight Loss</option>
+          <option>Muscle Gain</option>
+          <option>General Fitness</option>
+          <option>Athletic Performance</option>
+          <option>Stress Relief</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary full-w">Complete Registration</button>
+      <div class="form-status" id="signupStatus"></div>
+    </form>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
